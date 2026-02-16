@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<widget id="com.kindlemodshelf.connect4" version="1.0"
+  xmlns="http://www.w3.org/ns/widgets"
+  xmlns:kindle="http://kindle.amazon.com/ns/widget-extensions">
+  <name>Connect 4</name>
+  <description>Connect 4 for Illusion — kindlemodshelfguy</description>
+  <content src="index.html"/>
+  <feature name="http://kindle.amazon.com/apis" required="false">
+    <param name="device" value="yes"/>
+  </feature>
+</widget>
